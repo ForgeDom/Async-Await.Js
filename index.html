@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="form-container">
+        <form id="myForm" class="form">
+            <div class="inputField">
+                <label for="movie">Enter movie name</label>
+                <input type="text" id="movieInput" placeholder="Enter name.." required>
+            </div>
+             <div class="inputField">
+                <label for="author">Enter movie director</label>
+                <input type="text" id="directorInput" placeholder="Enter author.." required>
+            </div>
+            <div class="inputField">
+                <label for="genre">Enter movie genre</label>
+                <input type="text" id="genreInput" placeholder="Enter genre.." required>
+            </div>
+            <div class="inputField">
+                <label for="year">Enter movie year</label>
+                <input type="number" id="yearInput" placeholder="Enter year.." required>
+            </div>
+           
+            <button type="submit" class="btn">Submit</button>
+        </form>
+    </div>
+    <hr>
+    <div>
+        <select name="filter" id="filter">
+
+        </select>
+    </div>
+    <div class="movie-container">
+        <ul>
+           
+        </ul>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
